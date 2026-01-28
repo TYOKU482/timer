@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+/* ===== Layout ===== */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding-bottom: 40px;
+}
+
+.left, .right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== Cards ===== */
+.timer-card,
+.settings,
+.graph-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== Timer ===== */
+#timerCanvas {
+  display: block;
+  margin: 0 auto;
+}
+
+/* ===== Buttons ===== */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.buttons button {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.buttons button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+#startBtn { background: #4285f4; color: #fff; }
+#stopBtn  { background: #e0e0e0; }
+#resetBtn { background: #fbbc04; }
+#recordBtn{ background: #34a853; color: #fff; }
+
+/* ===== Settings ===== */
+.settings label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-size: 14px;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.settings select,
+.settings input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.subject-add {
+  display: flex;
+  gap: 6px;
+}
+
+.subject-add button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  background: #4285f4;
+  color: #fff;
+}
+
+/* ===== Graph ===== */
+.graph-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.graph-tabs button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #e0e0e0;
+}
+
+.graph-tabs button.active {
+  background: #4285f4;
+  color: #fff;
+}
+
+.graph-title {
+  font-size: 14px;
+  margin: 14px 0 6px;
+}
+
+#noDataMsg {
+  margin: 20px 0;
+  color: #777;
+  font-size: 14px;
+}
+
+/* ===== Modal ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  width: 260px;
+}
+
+.time-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 14px 0;
+}
+
+.time-inputs input {
+  width: 60px;
+  padding: 6px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-buttons button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+#setTimeBtn {
+  background: #4285f4;
+  color: #fff;
+}
